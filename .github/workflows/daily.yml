@@ -1,0 +1,45 @@
+name: GEO 每日自动生成与发布
+
+on:
+  schedule:
+    # UTC 01:00 = 北京时间 09:00，每天一篇
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "本次生成几个选题"
+        required: false
+        default: "1"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 生成文案（增量，不重复）
+        run: python src/generate.py --unpublished --limit ${{ github.event.inputs.count || '1' }} --video
+
+      - name: 构建静态站
+        run: |
+          python src/build_site.py \
+            --site-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+
+      - name: 提交并推送
+        run: |
+          git config user.name "geo-engine-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "本次无新内容，跳过提交"
+          else
+            git commit -m "chore(geo): $(date -u +%F) 自动生成内容与站点"
+            git push
+          fi

@@ -1,0 +1,29 @@
+
+:root{--ink:#16202b;--ink2:#42536a;--ink3:#7b8a9d;--line:#e4eaf1;--blue:#1f5fbf;--bg:#fbfcfe}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+font-size:16px;line-height:1.85;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px 70px}
+header.site{border-bottom:1px solid var(--line);padding:26px 0 18px;margin-bottom:26px}
+header.site a{color:var(--ink);text-decoration:none;font-weight:700;font-size:17px}
+header.site span{display:block;font-size:13px;color:var(--ink3);margin-top:4px}
+h1{font-size:27px;line-height:1.4;margin:16px 0 10px;letter-spacing:-.01em}
+h2{font-size:20px;margin:36px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16.5px;margin:22px 0 4px}
+p{margin:11px 0}
+a{color:var(--blue)}
+.meta{font-size:13px;color:var(--ink3);margin-bottom:18px}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:13.5px;background:#fff}
+th,td{padding:9px 11px;border:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#eef2f8;font-weight:600;color:var(--ink2)}
+blockquote{margin:14px 0;padding:10px 16px;border-left:3px solid var(--blue);background:#eef5ff;font-size:14.5px;color:var(--ink2)}
+ul,ol{padding-left:22px;margin:10px 0}
+li{margin:5px 0}
+hr{border:none;border-top:1px solid var(--line);margin:26px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}
+.card a{text-decoration:none;font-weight:600;font-size:15.5px}
+.card .p{font-size:12.5px;color:var(--ink3);margin-top:2px}
+.contact{background:#0f2f5c;color:#eaf2ff;border-radius:10px;padding:18px 22px;margin:34px 0 0;font-size:14.5px}
+.contact b{color:#8fc0ff}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:16px;font-size:12.5px;color:var(--ink3)}
+.badge{display:inline-block;font-size:12px;background:#eaf2ff;color:var(--blue);border-radius:20px;padding:1px 9px;margin-right:6px}
