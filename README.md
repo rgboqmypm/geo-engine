@@ -62,8 +62,18 @@ GitHub Pages 从 docs/ 自动发布  →  一个持续增长的公开页面集
 
 **原因**：批处理文件被存成了 `UTF-8 + LF 换行`，cmd 按 GBK 解析就全乱了。
 
-**已修复**：现在的 bat 是 `GBK + CRLF`，已实测通过。如果还报错，说明文件被编辑器改过——
-用记事本打开另存为「ANSI」编码即可，或者干脆不用 bat，直接在 Git Bash 里跑：
+**已修复**：现在的 bat 是 `GBK + CRLF`，并且**内置了 git 路径探测**（不依赖系统 PATH）。
+如果还报错，说明文件被编辑器改过——用记事本打开另存为「ANSI」编码即可。
+
+**如果提示 `'git' 不是内部或外部命令`**：说明你的系统 PATH 里没有 git。
+脚本会自动去这四个位置找：WorkBuddy 自带的 PortableGit、`C:\Program Files\Git`、
+`C:\Program Files (x86)\Git`、用户目录下的 Git。都找不到就装一个：
+https://git-scm.com/download/win （一路下一步即可，装完重新双击 bat）。
+
+不想装也行，直接在网页上传：仓库页 → **Add file → Upload files** → 把 `geo-engine` 文件夹里的
+内容全选拖进去。注意 `.github` 是隐藏文件夹，要先在资源管理器里勾"显示隐藏项目"。
+
+**或者用 Git Bash 手动跑**：
 
 ```bash
 cd /d/WorkBuddy/geo-engine
