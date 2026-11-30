@@ -56,6 +56,26 @@ GitHub Pages 从 docs/ 自动发布  →  一个持续增长的公开页面集
 然后进 **Actions** 标签页，点一次 `GEO 每日自动生成与发布` 的 **Run workflow**，
 先手动触发一次，确认能跑通，之后每天 09:00 会自动跑。
 
+### 如果双击 bat 报错
+
+**症状**：黑框里出现一堆 `'ngine' 不是内部或外部命令`、`'pm' 不是……` 这种碎片错误。
+
+**原因**：批处理文件被存成了 `UTF-8 + LF 换行`，cmd 按 GBK 解析就全乱了。
+
+**已修复**：现在的 bat 是 `GBK + CRLF`，已实测通过。如果还报错，说明文件被编辑器改过——
+用记事本打开另存为「ANSI」编码即可，或者干脆不用 bat，直接在 Git Bash 里跑：
+
+```bash
+cd /d/WorkBuddy/geo-engine
+git remote add origin https://github.com/rgboqmypm/geo-engine.git
+git branch -M main
+git push -u origin main
+```
+
+**推送时要密码怎么办**：GitHub 已经不支持账号密码。去
+Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token，
+勾 `repo` 权限，拿到的 Token 当密码粘贴，用户名填 `rgboqmypm`。
+
 ---
 
 ## 本地也能跑
