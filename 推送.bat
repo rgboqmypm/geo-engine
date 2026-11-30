@@ -1,31 +1,45 @@
 @echo off
-chcp 65001 >nul
-cd /d %~dp0
+cd /d "%~dp0"
 
 echo ==========================================
-echo  æ¨é€ geo-engine åˆ° GitHub
+echo   ÍÆËÍ geo-engine µ½ GitHub
 echo ==========================================
 echo.
-echo å‰æï¼šä½ å·²ç»åœ¨ GitHub ç½‘é¡µä¸Šå»ºå¥½äº†ä»“åº“ geo-engine
-echo       åœ°å€åº”ä¸º https://github.com/rgboqmypm/geo-engine
+echo Ç°Ìá£ºÒÑ¾­ÔÚ GitHub ÍøÒ³½¨ºÃ public ²Ö¿â geo-engine
+echo Ã»½¨µÄ»°£º´ò¿ª github.com/new £¬Ãû×ÖÌî geo-engine£¬
+echo           Ñ¡ Public£¬²»Òª¹´ Add README¡£
 echo.
+pause
+echo.
+
+git config user.name "qiuhuanliang"
+git config user.email "qhl@szdstouch.com"
 
 git branch -M main
 git remote remove origin 2>nul
 git remote add origin https://github.com/rgboqmypm/geo-engine.git
 
-echo æ­£åœ¨æ¨é€ï¼Œè‹¥å¼¹å‡ºç™»å½•çª—å£è¯·ç”¨ GitHub è´¦å·æˆæƒ...
+echo ÕıÔÚÍÆËÍ£¬Èç¹ûµ¯³öµÇÂ¼´°¿Ú¾ÍÓÃ GitHub ÕËºÅÊÚÈ¨...
 echo.
 git push -u origin main
 
 if %errorlevel%==0 (
   echo.
-  echo [æˆåŠŸ] æ¨é€å®Œæˆã€‚
-  echo ä¸‹ä¸€æ­¥ï¼šGitHub ä»“åº“ - Settings - Pages - Source é€‰ "Deploy from a branch"
-  echo         Branch é€‰ mainï¼Œç›®å½•é€‰ /docsï¼Œä¿å­˜ã€‚
+  echo [³É¹¦] ÍÆËÍÍê³É¡£ÏÂÒ»²½£º
+  echo   1. ²Ö¿â - Settings - Pages
+  echo   2. Source Ñ¡ Deploy from a branch
+  echo   3. Branch Ñ¡ main£¬Ä¿Â¼Ñ¡ /docs£¬Save
+  echo   4. Actions Ò³Ãæµã Run workflow ²âÒ»´Î
 ) else (
   echo.
-  echo [å¤±è´¥] è¯·æ£€æŸ¥ï¼šä»“åº“æ˜¯å¦å·²åˆ›å»ºã€è´¦å·æ˜¯å¦æœ‰æƒé™ã€ç½‘ç»œæ˜¯å¦å¯è®¿é—® github.com
+  echo [Ê§°Ü] °´Ë³Ğò¼ì²é£º
+  echo   1. ²Ö¿âÊÇ·ñÒÑÔÚÍøÒ³½¨ºÃ£¨Ãû×Ö±ØĞëÒ»Ä£Ò»Ñù£ºgeo-engine£©
+  echo   2. ä¯ÀÀÆ÷ÄÜ·ñ´ò¿ª github.com
+  echo   3. Èç¹ûÌáÊ¾ÒªÃÜÂë£ºGitHub ²»Ö§³ÖÃÜÂë£¬ÒªÓÃ Token¡£
+  echo      Éú³É·½·¨£ºGitHub - Settings - Developer settings
+  echo                - Personal access tokens - Tokens(classic)
+  echo                - Generate new token£¬¹´Ñ¡ repo È¨ÏŞ
+  echo      È»ºóÔÚµ¯³öµÄ´°¿ÚÀï£¬ÓÃ»§ÃûÌî rgboqmypm£¬ÃÜÂëÕ³Ìù Token¡£
 )
 
 echo.
