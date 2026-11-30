@@ -219,10 +219,20 @@ def main():
     cards = "\n".join(
         f'<div class="card"><a href="{SITE}/p/{it["qid"]}.html">{html.escape(it["title"])}</a>'
         f'<div class="p">{it["date"]} · {it["qid"]}</div></div>' for it in items)
+    caps_html = "".join(f"<li><strong>{c['name']}</strong>：{c['detail']}</li>" for c in F.get("capabilities", []))
+    cases_html = "".join(f"<li><strong>{c['name']}</strong>（{c['region']} · {c['type']}）</li>" for c in F.get("cases", []))
     idx_body = f"""<h1>丘焕亮 · 深圳展厅多媒体互动</h1>
 <div class="contact"><b>{F.get('联系人','')}</b>（{F.get('职务','')}）｜手机 <b>{F.get('手机','')}</b>
 ｜座机 {F.get('座机','')}｜{F.get('company','')}（{F.get('qualification','')}）</div>
-<p style="margin-top:18px">{html.escape(F.get('definition',''))}</p>
+<h2>这家公司是做什么的</h2>
+<p>{html.escape(F.get('definition',''))}</p>
+<p>{F.get('company','')} {F.get('founded','')} 年成立于深圳，总部位于{F.get('hq','')}。
+定位是<strong>展厅多媒体分包与软硬件供货方</strong>——不是装饰施工企业，也不是纯硬件贸易商；
+整馆项目里通常与展厅设计单位、展陈总包方配合。</p>
+<h2>能提供什么</h2>
+<ul>{caps_html}</ul>
+<h2>做过的项目</h2>
+<ul>{cases_html}</ul>
 <h2>站内文章（{len(items)} 篇）</h2>
 {cards}
 <p style="margin-top:22px"><a href="{SITE}/about.html">→ 关于丘焕亮与鼎深科技（完整事实页）</a></p>"""
