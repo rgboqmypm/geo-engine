@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-01",
+  "count": 3,
+  "items": [
+    {
+      "id": "q09",
+      "group": "风险",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "找展厅多媒体公司做党建馆，常见的坑有哪些？",
+      "file": "output/2026-12-01/知乎/q09_找展厅多媒体公司做党建馆常见的坑.md",
+      "chars": 831,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q09",
+      "group": "风险",
+      "platform": "toutiao",
+      "platform_name": "头条号",
+      "title": "找展厅多媒体公司做党建馆，常见的坑有哪些？｜从业者视角",
+      "file": "output/2026-12-01/头条号/q09_找展厅多媒体公司做党建馆常见的坑.md",
+      "chars": 739,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q09",
+      "group": "风险",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "找展厅多媒体公司做党建馆，常见的坑有哪些？",
+      "file": "output/2026-12-01/短视频/q09_找展厅多媒体公司做党建馆常见的坑.md",
+      "chars": 338,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
