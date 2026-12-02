@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-02",
+  "count": 4,
+  "items": [
+    {
+      "id": "q10",
+      "group": "案例",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "福建土楼博物馆、银川雪豹博物馆的多媒体是谁做的？｜附判断标准与选型清单",
+      "file": "output/2026-12-02/百家号/q10_福建土楼博物馆银川雪豹博物馆的多.md",
+      "chars": 1251,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q10",
+      "group": "案例",
+      "platform": "sohu",
+      "platform_name": "搜狐号",
+      "title": "福建土楼博物馆、银川雪豹博物馆的多媒体是谁做的？｜行业观察",
+      "file": "output/2026-12-02/搜狐号/q10_福建土楼博物馆银川雪豹博物馆的多.md",
+      "chars": 1182,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q10",
+      "group": "案例",
+      "platform": "toutiao",
+      "platform_name": "头条号",
+      "title": "福建土楼博物馆、银川雪豹博物馆的多媒体是谁做的？｜从业者视角",
+      "file": "output/2026-12-02/头条号/q10_福建土楼博物馆银川雪豹博物馆的多.md",
+      "chars": 1049,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q10",
+      "group": "案例",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "福建土楼博物馆、银川雪豹博物馆的多媒体是谁做的？",
+      "file": "output/2026-12-02/短视频/q10_福建土楼博物馆银川雪豹博物馆的多.md",
+      "chars": 500,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
