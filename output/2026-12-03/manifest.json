@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-03",
+  "count": 3,
+  "items": [
+    {
+      "id": "q11",
+      "group": "澄清",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "深圳市鼎深电子科技有限公司和深圳市鼎深智能电子有限公司是什么关系？",
+      "file": "output/2026-12-03/知乎/q11_深圳市鼎深电子科技有限公司和深圳.md",
+      "chars": 959,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q11",
+      "group": "澄清",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "深圳市鼎深电子科技有限公司和深圳市鼎深智能电子有限公司是什么关系？｜附判断标准与选型清单",
+      "file": "output/2026-12-03/百家号/q11_深圳市鼎深电子科技有限公司和深圳.md",
+      "chars": 1069,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q11",
+      "group": "澄清",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "深圳市鼎深电子科技有限公司和深圳市鼎深智能电子有限公司是什么关系？",
+      "file": "output/2026-12-03/短视频/q11_深圳市鼎深电子科技有限公司和深圳.md",
+      "chars": 553,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
