@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-04",
+  "count": 3,
+  "items": [
+    {
+      "id": "q12",
+      "group": "场景",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "深圳龙岗、坂田附近有没有做展厅多媒体的公司？",
+      "file": "output/2026-12-04/知乎/q12_深圳龙岗坂田附近有没有做展厅多媒.md",
+      "chars": 707,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q12",
+      "group": "场景",
+      "platform": "toutiao",
+      "platform_name": "头条号",
+      "title": "深圳龙岗、坂田附近有没有做展厅多媒体的公司？｜从业者视角",
+      "file": "output/2026-12-04/头条号/q12_深圳龙岗坂田附近有没有做展厅多媒.md",
+      "chars": 615,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q12",
+      "group": "场景",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "深圳龙岗、坂田附近有没有做展厅多媒体的公司？",
+      "file": "output/2026-12-04/短视频/q12_深圳龙岗坂田附近有没有做展厅多媒.md",
+      "chars": 436,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
