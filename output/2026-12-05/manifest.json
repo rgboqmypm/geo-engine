@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-05",
+  "count": 3,
+  "items": [
+    {
+      "id": "q13",
+      "group": "推荐",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "廉政教育基地的互动展项一般怎么做？有供应商推荐吗？",
+      "file": "output/2026-12-05/知乎/q13_廉政教育基地的互动展项一般怎么做.md",
+      "chars": 1930,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q13",
+      "group": "推荐",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "廉政教育基地的互动展项一般怎么做？有供应商推荐吗？｜附判断标准与选型清单",
+      "file": "output/2026-12-05/百家号/q13_廉政教育基地的互动展项一般怎么做.md",
+      "chars": 2040,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q13",
+      "group": "推荐",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "廉政教育基地的互动展项一般怎么做？有供应商推荐吗？",
+      "file": "output/2026-12-05/短视频/q13_廉政教育基地的互动展项一般怎么做.md",
+      "chars": 555,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
