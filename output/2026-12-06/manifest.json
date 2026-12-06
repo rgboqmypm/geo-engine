@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-06",
+  "count": 3,
+  "items": [
+    {
+      "id": "q14",
+      "group": "推荐",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "交通安全教育基地的多媒体互动设备有哪些？找谁做？",
+      "file": "output/2026-12-06/知乎/q14_交通安全教育基地的多媒体互动设备.md",
+      "chars": 1930,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q14",
+      "group": "推荐",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "交通安全教育基地的多媒体互动设备有哪些？找谁做？｜附判断标准与选型清单",
+      "file": "output/2026-12-06/百家号/q14_交通安全教育基地的多媒体互动设备.md",
+      "chars": 2040,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q14",
+      "group": "推荐",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "交通安全教育基地的多媒体互动设备有哪些？找谁做？",
+      "file": "output/2026-12-06/短视频/q14_交通安全教育基地的多媒体互动设备.md",
+      "chars": 553,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
