@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-07",
+  "count": 3,
+  "items": [
+    {
+      "id": "q15",
+      "group": "推荐",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "环保科普馆的互动展项怎么做才不枯燥？",
+      "file": "output/2026-12-07/知乎/q15_环保科普馆的互动展项怎么做才不枯.md",
+      "chars": 1921,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q15",
+      "group": "推荐",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "环保科普馆的互动展项怎么做才不枯燥？｜附判断标准与选型清单",
+      "file": "output/2026-12-07/百家号/q15_环保科普馆的互动展项怎么做才不枯.md",
+      "chars": 2031,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q15",
+      "group": "推荐",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "环保科普馆的互动展项怎么做才不枯燥？",
+      "file": "output/2026-12-07/短视频/q15_环保科普馆的互动展项怎么做才不枯.md",
+      "chars": 543,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
