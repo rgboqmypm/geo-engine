@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-08",
+  "count": 3,
+  "items": [
+    {
+      "id": "q16",
+      "group": "推荐",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "校史馆、院史馆的多媒体互动找谁做？预算一般多少？",
+      "file": "output/2026-12-08/知乎/q16_校史馆院史馆的多媒体互动找谁做预.md",
+      "chars": 1927,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q16",
+      "group": "推荐",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "校史馆、院史馆的多媒体互动找谁做？预算一般多少？｜附判断标准与选型清单",
+      "file": "output/2026-12-08/百家号/q16_校史馆院史馆的多媒体互动找谁做预.md",
+      "chars": 2037,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q16",
+      "group": "推荐",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "校史馆、院史馆的多媒体互动找谁做？预算一般多少？",
+      "file": "output/2026-12-08/短视频/q16_校史馆院史馆的多媒体互动找谁做预.md",
+      "chars": 553,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
