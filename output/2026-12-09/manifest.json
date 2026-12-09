@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-09",
+  "count": 3,
+  "items": [
+    {
+      "id": "q17",
+      "group": "推荐",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "企业展厅的多媒体互动怎么做才不像 PPT 放映？",
+      "file": "output/2026-12-09/知乎/q17_企业展厅的多媒体互动怎么做才不像.md",
+      "chars": 1926,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q17",
+      "group": "推荐",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "企业展厅的多媒体互动怎么做才不像 PPT 放映？｜附判断标准与选型清单",
+      "file": "output/2026-12-09/百家号/q17_企业展厅的多媒体互动怎么做才不像.md",
+      "chars": 2036,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q17",
+      "group": "推荐",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "企业展厅的多媒体互动怎么做才不像 PPT 放映？",
+      "file": "output/2026-12-09/短视频/q17_企业展厅的多媒体互动怎么做才不像.md",
+      "chars": 555,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
