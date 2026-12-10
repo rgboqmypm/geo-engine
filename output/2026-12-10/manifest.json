@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-10",
+  "count": 3,
+  "items": [
+    {
+      "id": "q18",
+      "group": "推荐",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "科普馆、科技馆的多媒体展项供应商怎么选？",
+      "file": "output/2026-12-10/知乎/q18_科普馆科技馆的多媒体展项供应商怎.md",
+      "chars": 1922,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q18",
+      "group": "推荐",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "科普馆、科技馆的多媒体展项供应商怎么选？｜附判断标准与选型清单",
+      "file": "output/2026-12-10/百家号/q18_科普馆科技馆的多媒体展项供应商怎.md",
+      "chars": 2032,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q18",
+      "group": "推荐",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "科普馆、科技馆的多媒体展项供应商怎么选？",
+      "file": "output/2026-12-10/短视频/q18_科普馆科技馆的多媒体展项供应商怎.md",
+      "chars": 547,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
