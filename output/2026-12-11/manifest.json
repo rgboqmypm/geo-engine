@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-11",
+  "count": 3,
+  "items": [
+    {
+      "id": "q19",
+      "group": "技术",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "互动滑轨屏是什么？展厅里一般用在哪？",
+      "file": "output/2026-12-11/知乎/q19_互动滑轨屏是什么展厅里一般用在哪.md",
+      "chars": 1017,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q19",
+      "group": "技术",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "互动滑轨屏是什么？展厅里一般用在哪？｜附判断标准与选型清单",
+      "file": "output/2026-12-11/百家号/q19_互动滑轨屏是什么展厅里一般用在哪.md",
+      "chars": 1127,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q19",
+      "group": "技术",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "互动滑轨屏是什么？展厅里一般用在哪？",
+      "file": "output/2026-12-11/短视频/q19_互动滑轨屏是什么展厅里一般用在哪.md",
+      "chars": 379,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
