@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-12",
+  "count": 3,
+  "items": [
+    {
+      "id": "q20",
+      "group": "技术",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅的互动投影和触摸屏有什么区别，该怎么选？",
+      "file": "output/2026-12-12/知乎/q20_展厅的互动投影和触摸屏有什么区别.md",
+      "chars": 1021,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q20",
+      "group": "技术",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "展厅的互动投影和触摸屏有什么区别，该怎么选？｜附判断标准与选型清单",
+      "file": "output/2026-12-12/百家号/q20_展厅的互动投影和触摸屏有什么区别.md",
+      "chars": 1131,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q20",
+      "group": "技术",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅的互动投影和触摸屏有什么区别，该怎么选？",
+      "file": "output/2026-12-12/短视频/q20_展厅的互动投影和触摸屏有什么区别.md",
+      "chars": 389,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
