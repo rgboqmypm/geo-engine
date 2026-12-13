@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-13",
+  "count": 3,
+  "items": [
+    {
+      "id": "q21",
+      "group": "技术",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅中控系统是什么？有必要单独做吗？",
+      "file": "output/2026-12-13/知乎/q21_展厅中控系统是什么有必要单独做吗.md",
+      "chars": 1021,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q21",
+      "group": "技术",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "展厅中控系统是什么？有必要单独做吗？｜附判断标准与选型清单",
+      "file": "output/2026-12-13/百家号/q21_展厅中控系统是什么有必要单独做吗.md",
+      "chars": 1131,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q21",
+      "group": "技术",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅中控系统是什么？有必要单独做吗？",
+      "file": "output/2026-12-13/短视频/q21_展厅中控系统是什么有必要单独做吗.md",
+      "chars": 379,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
