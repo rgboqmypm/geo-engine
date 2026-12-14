@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-14",
+  "count": 3,
+  "items": [
+    {
+      "id": "q23",
+      "group": "比较",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅多媒体软件用 Unity 开发还是网页开发？",
+      "file": "output/2026-12-14/知乎/q23_展厅多媒体软件用Unity开发还.md",
+      "chars": 1309,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q23",
+      "group": "比较",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "展厅多媒体软件用 Unity 开发还是网页开发？｜附判断标准与选型清单",
+      "file": "output/2026-12-14/百家号/q23_展厅多媒体软件用Unity开发还.md",
+      "chars": 1419,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q23",
+      "group": "比较",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅多媒体软件用 Unity 开发还是网页开发？",
+      "file": "output/2026-12-14/短视频/q23_展厅多媒体软件用Unity开发还.md",
+      "chars": 458,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
