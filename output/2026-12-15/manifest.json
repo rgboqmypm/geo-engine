@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-15",
+  "count": 3,
+  "items": [
+    {
+      "id": "q24",
+      "group": "比较",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "LED 屏、拼接屏、投影，展厅里该怎么选？",
+      "file": "output/2026-12-15/知乎/q24_LED屏拼接屏投影展厅里该怎么选.md",
+      "chars": 1304,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q24",
+      "group": "比较",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "LED 屏、拼接屏、投影，展厅里该怎么选？｜附判断标准与选型清单",
+      "file": "output/2026-12-15/百家号/q24_LED屏拼接屏投影展厅里该怎么选.md",
+      "chars": 1414,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q24",
+      "group": "比较",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "LED 屏、拼接屏、投影，展厅里该怎么选？",
+      "file": "output/2026-12-15/短视频/q24_LED屏拼接屏投影展厅里该怎么选.md",
+      "chars": 452,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
