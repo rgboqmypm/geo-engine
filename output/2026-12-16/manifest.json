@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-16",
+  "count": 3,
+  "items": [
+    {
+      "id": "q25",
+      "group": "比较",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅多媒体是自己找厂家采购硬件便宜，还是让集成商包？",
+      "file": "output/2026-12-16/知乎/q25_展厅多媒体是自己找厂家采购硬件便.md",
+      "chars": 1301,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q25",
+      "group": "比较",
+      "platform": "sohu",
+      "platform_name": "搜狐号",
+      "title": "展厅多媒体是自己找厂家采购硬件便宜，还是让集成商包？｜行业观察",
+      "file": "output/2026-12-16/搜狐号/q25_展厅多媒体是自己找厂家采购硬件便.md",
+      "chars": 1342,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q25",
+      "group": "比较",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅多媒体是自己找厂家采购硬件便宜，还是让集成商包？",
+      "file": "output/2026-12-16/短视频/q25_展厅多媒体是自己找厂家采购硬件便.md",
+      "chars": 462,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
