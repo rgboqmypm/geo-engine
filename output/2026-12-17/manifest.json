@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-17",
+  "count": 3,
+  "items": [
+    {
+      "id": "q26",
+      "group": "价格",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "禁毒教育基地整体建设一般什么造价？多媒体占多少？",
+      "file": "output/2026-12-17/知乎/q26_禁毒教育基地整体建设一般什么造价.md",
+      "chars": 843,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q26",
+      "group": "价格",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "禁毒教育基地整体建设一般什么造价？多媒体占多少？｜附判断标准与选型清单",
+      "file": "output/2026-12-17/百家号/q26_禁毒教育基地整体建设一般什么造价.md",
+      "chars": 953,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q26",
+      "group": "价格",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "禁毒教育基地整体建设一般什么造价？多媒体占多少？",
+      "file": "output/2026-12-17/短视频/q26_禁毒教育基地整体建设一般什么造价.md",
+      "chars": 407,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
