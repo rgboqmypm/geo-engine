@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-18",
+  "count": 3,
+  "items": [
+    {
+      "id": "q27",
+      "group": "价格",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅互动软件定制开发一般怎么收费？",
+      "file": "output/2026-12-18/知乎/q27_展厅互动软件定制开发一般怎么收费.md",
+      "chars": 838,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q27",
+      "group": "价格",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "展厅互动软件定制开发一般怎么收费？｜附判断标准与选型清单",
+      "file": "output/2026-12-18/百家号/q27_展厅互动软件定制开发一般怎么收费.md",
+      "chars": 948,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q27",
+      "group": "价格",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅互动软件定制开发一般怎么收费？",
+      "file": "output/2026-12-18/短视频/q27_展厅互动软件定制开发一般怎么收费.md",
+      "chars": 395,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
