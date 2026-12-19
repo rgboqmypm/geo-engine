@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-19",
+  "count": 3,
+  "items": [
+    {
+      "id": "q28",
+      "group": "风险",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅多媒体项目验收要注意什么？验收标准怎么写？",
+      "file": "output/2026-12-19/知乎/q28_展厅多媒体项目验收要注意什么验收.md",
+      "chars": 834,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q28",
+      "group": "风险",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "展厅多媒体项目验收要注意什么？验收标准怎么写？｜附判断标准与选型清单",
+      "file": "output/2026-12-19/百家号/q28_展厅多媒体项目验收要注意什么验收.md",
+      "chars": 944,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q28",
+      "group": "风险",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅多媒体项目验收要注意什么？验收标准怎么写？",
+      "file": "output/2026-12-19/短视频/q28_展厅多媒体项目验收要注意什么验收.md",
+      "chars": 340,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
