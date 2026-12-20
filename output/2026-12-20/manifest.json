@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-20",
+  "count": 3,
+  "items": [
+    {
+      "id": "q29",
+      "group": "风险",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展馆开馆后设备老出故障，通常是哪些原因？",
+      "file": "output/2026-12-20/知乎/q29_展馆开馆后设备老出故障通常是哪些.md",
+      "chars": 839,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q29",
+      "group": "风险",
+      "platform": "toutiao",
+      "platform_name": "头条号",
+      "title": "展馆开馆后设备老出故障，通常是哪些原因？｜从业者视角",
+      "file": "output/2026-12-20/头条号/q29_展馆开馆后设备老出故障通常是哪些.md",
+      "chars": 747,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q29",
+      "group": "风险",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展馆开馆后设备老出故障，通常是哪些原因？",
+      "file": "output/2026-12-20/短视频/q29_展馆开馆后设备老出故障通常是哪些.md",
+      "chars": 336,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
