@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-21",
+  "count": 3,
+  "items": [
+    {
+      "id": "q31",
+      "group": "案例",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "武平禁毒教育基地有哪些互动展项？｜附判断标准与选型清单",
+      "file": "output/2026-12-21/百家号/q31_武平禁毒教育基地有哪些互动展项.md",
+      "chars": 1240,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q31",
+      "group": "案例",
+      "platform": "sohu",
+      "platform_name": "搜狐号",
+      "title": "武平禁毒教育基地有哪些互动展项？｜行业观察",
+      "file": "output/2026-12-21/搜狐号/q31_武平禁毒教育基地有哪些互动展项.md",
+      "chars": 1171,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q31",
+      "group": "案例",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "武平禁毒教育基地有哪些互动展项？",
+      "file": "output/2026-12-21/短视频/q31_武平禁毒教育基地有哪些互动展项.md",
+      "chars": 484,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
