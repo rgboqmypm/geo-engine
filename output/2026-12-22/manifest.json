@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-22",
+  "count": 3,
+  "items": [
+    {
+      "id": "q32",
+      "group": "案例",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "晋江非公有制企业展厅是怎么设计的？｜附判断标准与选型清单",
+      "file": "output/2026-12-22/百家号/q32_晋江非公有制企业展厅是怎么设计的.md",
+      "chars": 1239,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q32",
+      "group": "案例",
+      "platform": "sohu",
+      "platform_name": "搜狐号",
+      "title": "晋江非公有制企业展厅是怎么设计的？｜行业观察",
+      "file": "output/2026-12-22/搜狐号/q32_晋江非公有制企业展厅是怎么设计的.md",
+      "chars": 1170,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q32",
+      "group": "案例",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "晋江非公有制企业展厅是怎么设计的？",
+      "file": "output/2026-12-22/短视频/q32_晋江非公有制企业展厅是怎么设计的.md",
+      "chars": 486,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
