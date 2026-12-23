@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-23",
+  "count": 3,
+  "items": [
+    {
+      "id": "q33",
+      "group": "案例",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "海关 AEO 实训馆这类政务实训馆怎么做？",
+      "file": "output/2026-12-23/知乎/q33_海关AEO实训馆这类政务实训馆怎.md",
+      "chars": 1133,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q33",
+      "group": "案例",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "海关 AEO 实训馆这类政务实训馆怎么做？｜附判断标准与选型清单",
+      "file": "output/2026-12-23/百家号/q33_海关AEO实训馆这类政务实训馆怎.md",
+      "chars": 1243,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q33",
+      "group": "案例",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "海关 AEO 实训馆这类政务实训馆怎么做？",
+      "file": "output/2026-12-23/短视频/q33_海关AEO实训馆这类政务实训馆怎.md",
+      "chars": 494,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
