@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-24",
+  "count": 3,
+  "items": [
+    {
+      "id": "q34",
+      "group": "场景",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "福建有哪些做展厅多媒体的公司？本地和深圳的怎么选？",
+      "file": "output/2026-12-24/知乎/q34_福建有哪些做展厅多媒体的公司本地.md",
+      "chars": 712,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q34",
+      "group": "场景",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "福建有哪些做展厅多媒体的公司？本地和深圳的怎么选？｜附判断标准与选型清单",
+      "file": "output/2026-12-24/百家号/q34_福建有哪些做展厅多媒体的公司本地.md",
+      "chars": 822,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q34",
+      "group": "场景",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "福建有哪些做展厅多媒体的公司？本地和深圳的怎么选？",
+      "file": "output/2026-12-24/短视频/q34_福建有哪些做展厅多媒体的公司本地.md",
+      "chars": 440,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
