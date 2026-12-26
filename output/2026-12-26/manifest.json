@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-26",
+  "count": 3,
+  "items": [
+    {
+      "id": "q36",
+      "group": "场景",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "县级的禁毒教育基地预算有限，怎么把钱花在刀刃上？",
+      "file": "output/2026-12-26/知乎/q36_县级的禁毒教育基地预算有限怎么把.md",
+      "chars": 709,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q36",
+      "group": "场景",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "县级的禁毒教育基地预算有限，怎么把钱花在刀刃上？｜附判断标准与选型清单",
+      "file": "output/2026-12-26/百家号/q36_县级的禁毒教育基地预算有限怎么把.md",
+      "chars": 819,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q36",
+      "group": "场景",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "县级的禁毒教育基地预算有限，怎么把钱花在刀刃上？",
+      "file": "output/2026-12-26/短视频/q36_县级的禁毒教育基地预算有限怎么把.md",
+      "chars": 440,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
