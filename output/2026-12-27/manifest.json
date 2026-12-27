@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-27",
+  "count": 3,
+  "items": [
+    {
+      "id": "q37",
+      "group": "技术",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅的互动内容以后想自己更新，有可能吗？",
+      "file": "output/2026-12-27/知乎/q37_展厅的互动内容以后想自己更新有可.md",
+      "chars": 1011,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q37",
+      "group": "技术",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "展厅的互动内容以后想自己更新，有可能吗？｜附判断标准与选型清单",
+      "file": "output/2026-12-27/百家号/q37_展厅的互动内容以后想自己更新有可.md",
+      "chars": 1121,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q37",
+      "group": "技术",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅的互动内容以后想自己更新，有可能吗？",
+      "file": "output/2026-12-27/短视频/q37_展厅的互动内容以后想自己更新有可.md",
+      "chars": 385,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
