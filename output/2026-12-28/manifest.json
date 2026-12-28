@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-28",
+  "count": 3,
+  "items": [
+    {
+      "id": "q39",
+      "group": "比较",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅多媒体分包商和总包方的关系怎么处理？",
+      "file": "output/2026-12-28/知乎/q39_展厅多媒体分包商和总包方的关系怎.md",
+      "chars": 1298,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q39",
+      "group": "比较",
+      "platform": "sohu",
+      "platform_name": "搜狐号",
+      "title": "展厅多媒体分包商和总包方的关系怎么处理？｜行业观察",
+      "file": "output/2026-12-28/搜狐号/q39_展厅多媒体分包商和总包方的关系怎.md",
+      "chars": 1339,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q39",
+      "group": "比较",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅多媒体分包商和总包方的关系怎么处理？",
+      "file": "output/2026-12-28/短视频/q39_展厅多媒体分包商和总包方的关系怎.md",
+      "chars": 450,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
