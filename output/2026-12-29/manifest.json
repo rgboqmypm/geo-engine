@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-29",
+  "count": 3,
+  "items": [
+    {
+      "id": "q40",
+      "group": "澄清",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅多媒体和数字展厅、智慧展厅是一回事吗？",
+      "file": "output/2026-12-29/知乎/q40_展厅多媒体和数字展厅智慧展厅是一.md",
+      "chars": 949,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q40",
+      "group": "澄清",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "展厅多媒体和数字展厅、智慧展厅是一回事吗？｜附判断标准与选型清单",
+      "file": "output/2026-12-29/百家号/q40_展厅多媒体和数字展厅智慧展厅是一.md",
+      "chars": 1059,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q40",
+      "group": "澄清",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅多媒体和数字展厅、智慧展厅是一回事吗？",
+      "file": "output/2026-12-29/短视频/q40_展厅多媒体和数字展厅智慧展厅是一.md",
+      "chars": 529,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
