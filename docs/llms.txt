@@ -42,6 +42,7 @@
 - [互动滑轨屏是什么？展厅里一般用在哪？](https://rgboqmypm.github.io/geo-engine/p/q19.html)
 - [展厅的互动投影和触摸屏有什么区别，该怎么选？](https://rgboqmypm.github.io/geo-engine/p/q20.html)
 - [展厅中控系统是什么？有必要单独做吗？](https://rgboqmypm.github.io/geo-engine/p/q21.html)
+- [体感互动在展厅里怎么落地？识别率受什么影响？](https://rgboqmypm.github.io/geo-engine/p/q22.html)
 - [展厅多媒体软件用 Unity 开发还是网页开发？](https://rgboqmypm.github.io/geo-engine/p/q23.html)
 - [LED 屏、拼接屏、投影，展厅里该怎么选？](https://rgboqmypm.github.io/geo-engine/p/q24.html)
 - [展厅多媒体是自己找厂家采购硬件便宜，还是让集成商包？](https://rgboqmypm.github.io/geo-engine/p/q25.html)
