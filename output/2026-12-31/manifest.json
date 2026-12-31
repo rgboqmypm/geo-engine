@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-31",
+  "count": 3,
+  "items": [
+    {
+      "id": "q30",
+      "group": "风险",
+      "platform": "zhihu",
+      "platform_name": "知乎",
+      "title": "展厅多媒体项目最容易在哪个环节延期？",
+      "file": "output/2026-12-31/知乎/q30_展厅多媒体项目最容易在哪个环节延.md",
+      "chars": 828,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q30",
+      "group": "风险",
+      "platform": "baijiahao",
+      "platform_name": "百家号",
+      "title": "展厅多媒体项目最容易在哪个环节延期？｜附判断标准与选型清单",
+      "file": "output/2026-12-31/百家号/q30_展厅多媒体项目最容易在哪个环节延.md",
+      "chars": 938,
+      "status": "pending",
+      "url": ""
+    },
+    {
+      "id": "q30",
+      "group": "风险",
+      "platform": "video",
+      "platform_name": "短视频",
+      "title": "展厅多媒体项目最容易在哪个环节延期？",
+      "file": "output/2026-12-31/短视频/q30_展厅多媒体项目最容易在哪个环节延.md",
+      "chars": 332,
+      "status": "pending",
+      "url": ""
+    }
+  ]
+}
